@@ -1,0 +1,228 @@
+@import "tailwindcss";
+@import "tw-animate-css";
+
+@custom-variant dark (&:is(.dark *));
+
+/*
+  Gashi Installationen — Design system
+  Primary: crimson #BE1E2D · Secondary: navy #1B365D · Tertiary: cyan #5AC8FA
+  Neutral: charcoal #1A1A1A · Canvas: #F2F2F4 · Alt section: #F5F5F7
+*/
+@theme {
+  --font-sans: "Hanken Grotesk", ui-sans-serif, system-ui, sans-serif;
+
+  /* Primary — crimson red ramp */
+  --color-primary-50: #fbf0f1;
+  --color-primary-100: #f7dde0;
+  --color-primary-200: #eeb6bc;
+  --color-primary-300: #e38a94;
+  --color-primary-400: #d55462;
+  --color-primary-500: #c93543;
+  --color-primary-600: #be1e2d;
+  --color-primary-700: #a81a28;
+  --color-primary-800: #8c1522;
+  --color-primary-900: #6e111b;
+  --color-primary-950: #38090e;
+
+  /* Secondary — dark navy ramp */
+  --color-secondary-50: #edf2f8;
+  --color-secondary-100: #d6e0ee;
+  --color-secondary-200: #acc0da;
+  --color-secondary-300: #7d9cc2;
+  --color-secondary-400: #4f77a8;
+  --color-secondary-500: #2d5387;
+  --color-secondary-600: #1b365d;
+  --color-secondary-700: #172f50;
+  --color-secondary-800: #122640;
+  --color-secondary-900: #0e1d31;
+  --color-secondary-950: #0a1524;
+
+  /* Tertiary — cyan / light azure ramp */
+  --color-tertiary-50: #edf9fe;
+  --color-tertiary-100: #d6f1fd;
+  --color-tertiary-200: #b0e5fc;
+  --color-tertiary-300: #85d6fa;
+  --color-tertiary-400: #5ac8fa;
+  --color-tertiary-500: #33b5f2;
+  --color-tertiary-600: #1d9adb;
+  --color-tertiary-700: #177bb2;
+  --color-tertiary-800: #145f89;
+  --color-tertiary-900: #124a6b;
+  --color-tertiary-950: #0c3349;
+
+  /* Neutral — charcoal ramp */
+  --color-neutral-50: #f7f7f8;
+  --color-neutral-100: #ececef;
+  --color-neutral-200: #d6d7db;
+  --color-neutral-300: #b4b5bc;
+  --color-neutral-400: #8c8d97;
+  --color-neutral-500: #6b6c76;
+  --color-neutral-600: #54555d;
+  --color-neutral-700: #43444b;
+  --color-neutral-800: #36363c;
+  --color-neutral-900: #2a2a2f;
+  --color-neutral-950: #1a1a1a;
+
+  /* Semantic shadcn tokens */
+  --radius-sm: calc(var(--radius) - 4px);
+  --radius-md: calc(var(--radius) - 2px);
+  --radius-lg: var(--radius);
+  --radius-xl: calc(var(--radius) + 4px);
+  --radius-2xl: calc(var(--radius) + 8px);
+}
+
+:root {
+  --radius: 0.75rem;
+
+  --background: #f2f2f4;
+  --foreground: #1a1a1a;
+
+  --card: #ffffff;
+  --card-foreground: #1a1a1a;
+
+  --popover: #ffffff;
+  --popover-foreground: #1a1a1a;
+
+  --primary: #be1e2d;
+  --primary-foreground: #ffffff;
+
+  --secondary: #ececef;
+  --secondary-foreground: #1a1a1a;
+
+  --muted: #f5f5f7;
+  --muted-foreground: #54555d;
+
+  --accent: #edf2f8;
+  --accent-foreground: #1b365d;
+
+  --destructive: #be1e2d;
+  --destructive-foreground: #ffffff;
+
+  --border: #d6d7db;
+  --input: #d6d7db;
+  --ring: #be1e2d;
+
+  --chart-1: #be1e2d;
+  --chart-2: #1b365d;
+  --chart-3: #5ac8fa;
+  --chart-4: #eeb6bc;
+  --chart-5: #7d9cc2;
+
+  --sidebar: #ffffff;
+  --sidebar-foreground: #1a1a1a;
+  --sidebar-primary: #be1e2d;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #f5f5f7;
+  --sidebar-accent-foreground: #1b365d;
+  --sidebar-border: #d6d7db;
+  --sidebar-ring: #be1e2d;
+}
+
+.dark {
+  --background: #0e1d31;
+  --foreground: #ececef;
+
+  --card: #122640;
+  --card-foreground: #ececef;
+
+  --popover: #122640;
+  --popover-foreground: #ececef;
+
+  --primary: #be1e2d;
+  --primary-foreground: #ffffff;
+
+  --secondary: #172f50;
+  --secondary-foreground: #ececef;
+
+  --muted: #0e1d31;
+  --muted-foreground: #7d9cc2;
+
+  --accent: #1b365d;
+  --accent-foreground: #d6e0ee;
+
+  --destructive: #e38a94;
+  --destructive-foreground: #1a1a1a;
+
+  --border: #172f50;
+  --input: #172f50;
+  --ring: #5ac8fa;
+
+  --chart-1: #be1e2d;
+  --chart-2: #5ac8fa;
+  --chart-3: #7d9cc2;
+  --chart-4: #d55462;
+  --chart-5: #85d6fa;
+
+  --sidebar: #122640;
+  --sidebar-foreground: #ececef;
+  --sidebar-primary: #be1e2d;
+  --sidebar-primary-foreground: #ffffff;
+  --sidebar-accent: #1b365d;
+  --sidebar-accent-foreground: #d6e0ee;
+  --sidebar-border: #172f50;
+  --sidebar-ring: #5ac8fa;
+}
+
+@theme inline {
+  --color-background: var(--background);
+  --color-foreground: var(--foreground);
+  --color-card: var(--card);
+  --color-card-foreground: var(--card-foreground);
+  --color-popover: var(--popover);
+  --color-popover-foreground: var(--popover-foreground);
+  --color-primary: var(--primary);
+  --color-primary-foreground: var(--primary-foreground);
+  --color-secondary: var(--secondary);
+  --color-secondary-foreground: var(--secondary-foreground);
+  --color-muted: var(--muted);
+  --color-muted-foreground: var(--muted-foreground);
+  --color-accent: var(--accent);
+  --color-accent-foreground: var(--accent-foreground);
+  --color-destructive: var(--destructive);
+  --color-destructive-foreground: var(--destructive-foreground);
+  --color-border: var(--border);
+  --color-input: var(--input);
+  --color-ring: var(--ring);
+  --color-chart-1: var(--chart-1);
+  --color-chart-2: var(--chart-2);
+  --color-chart-3: var(--chart-3);
+  --color-chart-4: var(--chart-4);
+  --color-chart-5: var(--chart-5);
+  --color-sidebar: var(--sidebar);
+  --color-sidebar-foreground: var(--sidebar-foreground);
+  --color-sidebar-primary: var(--sidebar-primary);
+  --color-sidebar-primary-foreground: var(--sidebar-primary-foreground);
+  --color-sidebar-accent: var(--sidebar-accent);
+  --color-sidebar-accent-foreground: var(--sidebar-accent-foreground);
+  --color-sidebar-border: var(--sidebar-border);
+  --color-sidebar-ring: var(--sidebar-ring);
+}
+
+@layer base {
+  * {
+    @apply border-border outline-ring/50;
+  }
+
+  html {
+    scroll-behavior: smooth;
+  }
+
+  body {
+    @apply bg-background text-foreground antialiased;
+    font-feature-settings: "ss01", "ss02";
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  *,
+  *::before,
+  *::after {
+    animation-duration: 0.01ms !important;
+    animation-iteration-count: 1 !important;
+    transition-duration: 0.01ms !important;
+  }
+}
