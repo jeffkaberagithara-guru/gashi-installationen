@@ -11,13 +11,10 @@ function Footer() {
         <div className="flex flex-col gap-4">
           <Link
             to="/"
-            className="flex items-center gap-2.5"
             aria-label={`${SITE.tradeName} – Startseite`}
+            className="inline-flex w-fit items-center rounded-xl bg-white p-3 shadow-sm"
           >
             <Logo />
-            <span className="text-lg font-bold tracking-tight text-white">
-              Gashi Installations
-            </span>
           </Link>
           <p className="text-sm leading-relaxed text-neutral-400">
             {SITE.tagline} im {SITE.address.district} in Wien. Meisterbetrieb mit

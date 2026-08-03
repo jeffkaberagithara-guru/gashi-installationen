@@ -40,9 +40,6 @@ function Header() {
           aria-label={`${SITE.tradeName} – Startseite`}
         >
           <Logo />
-          <span className="text-lg font-bold tracking-tight text-primary">
-            Gashi Installations
-          </span>
         </Link>
 
         <nav

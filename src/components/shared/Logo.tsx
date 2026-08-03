@@ -12,22 +12,22 @@ export function Logo({ className }: { className?: string }) {
       <span
         aria-hidden="true"
         className={cn(
-          "flex size-9 shrink-0 items-center justify-center rounded-lg bg-primary text-primary-foreground shadow-sm",
+          "flex size-12 shrink-0 items-center justify-center rounded-lg bg-primary text-primary-foreground shadow-sm",
           className
         )}
       >
-        <Wrench className="size-5" />
+        <Wrench className="size-6" />
       </span>
     )
   }
 
   return (
     <img
-      src="/logo.svg"
+      src="/logo.png"
       alt={`${SITE.name} Logo`}
-      width={36}
-      height={36}
-      className={cn("size-9 shrink-0 rounded-lg object-contain", className)}
+      width={480}
+      height={131}
+      className={cn("h-12 w-auto shrink-0 object-contain", className)}
       onError={() => setLogoFailed(true)}
     />
   )
