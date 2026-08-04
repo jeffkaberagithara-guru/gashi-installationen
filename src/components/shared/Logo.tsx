@@ -23,11 +23,11 @@ export function Logo({ className }: { className?: string }) {
 
   return (
     <img
-      src="/logo.png"
+      src="/logo2-nav.png"
       alt={`${SITE.name} Logo`}
-      width={480}
-      height={131}
-      className={cn("h-12 w-auto shrink-0 object-contain", className)}
+      width={511}
+      height={112}
+      className={cn("h-10 w-auto shrink-0 object-contain sm:h-12", className)}
       onError={() => setLogoFailed(true)}
     />
   )
