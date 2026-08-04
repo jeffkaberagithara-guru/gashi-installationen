@@ -83,7 +83,7 @@ export function organizationSchema(): Record<string, unknown> {
     url: SITE.url,
     email: SITE.email,
     telephone: SITE.phoneDisplay,
-    logo: `${SITE.url}/logo.png`,
+    logo: `${SITE.url}/logo2-nav.png`,
     founder: { "@type": "Person", name: SITE.managingDirector },
   }
 }
